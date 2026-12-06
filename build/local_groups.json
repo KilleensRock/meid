@@ -696,6 +696,60 @@
    "name": "Waterford Traveller Community Development Project",
    "group": "Traveller organisation",
    "national": false
+  },
+  "8455438": {
+   "rcn": "20029371",
+   "name": "Cill Dara Housing Company",
+   "group": "Approved housing body",
+   "national": false
+  },
+  "4566960": {
+   "rcn": "20046477",
+   "name": "Teach Tearmainn Housing Association",
+   "group": "Approved housing body",
+   "national": false
+  },
+  "6371678": {
+   "rcn": "20029951",
+   "name": "Monasterevin Housing Association",
+   "group": "Approved housing body",
+   "national": false
+  },
+  "7596798": {
+   "rcn": "20065706",
+   "name": "Cill Urnai Housing Association",
+   "group": "Approved housing body",
+   "national": false
+  },
+  "3009476": {
+   "rcn": "20061289",
+   "name": "Crochta na Gréine Housing Association",
+   "group": "Approved housing body",
+   "national": false
+  },
+  "2601766": {
+   "rcn": "20031497",
+   "name": "Droichead Nua Housing Association",
+   "group": "Approved housing body",
+   "national": false
+  },
+  "4787110": {
+   "rcn": "20034825",
+   "name": "Rathangan Housing Association",
+   "group": "Approved housing body",
+   "national": false
+  },
+  "7950864": {
+   "rcn": "20033248",
+   "name": "Rathangan Sheltered Housing Association",
+   "group": "Approved housing body",
+   "national": false
+  },
+  "2814233": {
+   "rcn": "20039714",
+   "name": "Kilcullen Sheltered Housing",
+   "group": "Approved housing body",
+   "national": false
   }
  }
 }
